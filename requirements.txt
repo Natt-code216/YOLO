@@ -1,0 +1,20 @@
+# YOLOv12 课程大作业依赖
+# 安装命令：D:/app/anaconda/envs/pytorch2.5.0/python.exe -m pip install -r requirements.txt
+#
+# 注意：torch/torchvision 已在 pytorch2.5.0 环境中预装（2.7.1+cu128），不在此重装
+# 注意：flash-attn 在 Windows + Python 3.12 下无法安装，已跳过
+
+# YOLO 工具链（yolov12 fork 会覆盖官方 ultralytics）
+ultralytics>=8.3.0
+huggingface_hub>=0.20.0
+
+# 数据处理与可视化
+opencv-python>=4.8.0
+pandas>=2.0.0
+seaborn>=0.13.0
+
+# 以下已在 env 中预装，列出用于版本记录
+# matplotlib>=3.10.0   # 已装 3.10.9
+# numpy>=1.24.0        # 已装 2.1.2
+# pillow>=10.0.0       # 已装 11.0.0
+# tqdm>=4.65.0         # 已装 4.67.3

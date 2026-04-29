@@ -1,0 +1,3 @@
+model,setting,mAP50,mAP50_95,note
+yolov12n_zeroshot,COCO预训练直接推理VOC,0.0926,0.0766,COCO预训练直接推理VOC（零样本，nc不匹配时指标仅供参考）
+yolov12n_finetuned,VOC微调后推理,0.7679,0.564,在VOC trainval上微调50epoch后在VOC test上评估

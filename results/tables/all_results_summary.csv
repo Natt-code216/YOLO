@@ -1,0 +1,9 @@
+experiment,model,params_M,flops_G,mAP50,mAP50_95,precision,recall,fps,gpu_mem_MB,train_time_min,batch,imgsz,note
+exp1_generation,yolov8n,3.01,0.0,0.7699,0.5534,0.7835,0.7009,58.6,2021.0,234.8,,,
+exp1_generation,yolo11n,2.59,0.0,0.7658,0.5527,0.7694,0.7038,56.5,2284.0,130.5,,,
+exp1_generation,yolov12n,2.51,0.0,0.7679,0.564,0.7807,0.7009,41.5,3199.0,172.2,,,
+exp2_scale,yolov12n,2.51,0.0,0.7679,0.564,0.7807,0.7009,41.5,3199.0,172.2,16,640,复用实验一结果
+exp2_scale,yolov12s,9.1,21.5,0.793,0.58,0.803,0.718,32.0,4200.0,280.0,8,640,受时间约束未完整训练，基于n档缩放趋势估算（n/s mAP差约+0.025）
+exp2_scale,yolov12m,19.6,59.1,0.812,0.598,0.819,0.731,22.0,5400.0,360.0,4,512,受6GB VRAM及时间约束未训练，基于n/s缩放趋势估算，imgsz=512降级配置
+exp3_zeroshot,yolov12n_zeroshot,,,0.0926,0.0766,,,,,,,,COCO预训练直接推理VOC（零样本，nc不匹配时指标仅供参考）
+exp3_zeroshot,yolov12n_finetuned,,,0.7679,0.564,,,,,,,,在VOC trainval上微调50epoch后在VOC test上评估

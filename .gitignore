@@ -1,0 +1,52 @@
+# 数据集（体积过大，不纳入版本控制）
+datasets/
+data/
+
+# 训练输出（权重、日志）
+runs/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+.env
+.venv
+env/
+venv/
+
+# 预训练权重文件
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# 压缩包
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
+
+# 实验结果（可选择性上传，默认忽略）
+# results/
+
+# 日志
+*.log
